@@ -1,0 +1,15 @@
+{
+    "name": "Kuhn Figlet",
+    "description": "This is my first NFT, ASCII Art",
+    "image": "https://ipfs.io/ipfs/bafkreihbuisp2wn72j2dojsmqxrfwlsv6jsqqmzgl3pi5pmrtzvhwsee3e",
+    "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Black"
+    },
+    {
+      "trait_type": "Type",
+      "value": "Image"
+    }
+  ]
+}
